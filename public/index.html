@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ CORE_SECURE_COMMS // KALI_V4</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+
+<div class="terminal-wrapper">
+    <div class="terminal-panel">
+        
+        <div class="terminal-header">
+            <div class="terminal-title">STRICT_PRIVATE_COMMS_v4.02</div>
+            <div id="status-badge" style="color: #ff3333;">[OFFLINE]</div>
+        </div>
+
+        <div id="auth-view" class="auth-screen">
+            <h2>INITIALIZE ENCRYPTED LINK</h2>
+            <p style="font-size: 0.85rem; color: #777;">Enter matching seed phrases. Maximum capability 2 node allocations.</p>
+            <div class="terminal-input-group">
+                <input type="text" id="username-input" placeholder="Enter User Alias / Codename..." autocomplete="off">
+                <input type="password" id="room-code-input" placeholder="Enter Secret Room Seed..." autocomplete="off">
+                <button id="join-btn" class="term-btn">> CONNECT INSTANCE</button>
+            </div>
+            <div id="auth-err" style="color: var(--alert-red); font-size:0.85rem;"></div>
+        </div>
+
+        <div id="chat-view" class="chat-screen">
+            <div id="chat-output" class="chat-display">
+                </div>
+            
+            <div id="typing-indicator" class="indicators-bar"></div>
+
+            <div class="chat-input-area">
+                <input type="text" id="message-input" placeholder="Type encrypted message payload..." autocomplete="off" disabled>
+                <button id="send-btn" class="term-btn" disabled>SEND</button>
+                <button id="clear-btn" class="term-btn" style="border-color: var(--alert-red); color: var(--alert-red);">PURGE</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

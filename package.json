@@ -1,0 +1,16 @@
+{
+  "name": "secure-cyber-chat",
+  "version": "1.0.0",
+  "description": "Secure E2EE private chat with a hacker terminal aesthetic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0",
+    "helmet": "^7.1.0",
+    "socket.io": "^4.7.5"
+  }
+}
